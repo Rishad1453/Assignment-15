@@ -4,35 +4,31 @@
 
 ---
 
-## 📚 Documentation Index
+## 📚 Documentation
 
-### Project Overview
-- [`context.md`](context.md) - Complete project structure and 6-phase implementation guide
-- [`PROJECT_STATUS.md`](PROJECT_STATUS.md) - Current project status and progress tracking
+### Available Documentation
+- [`DELIVERABLES.md`](DELIVERABLES.md) - Project deliverables and requirements
+- [`SWAGGER_GUIDE.md`](SWAGGER_GUIDE.md) - API documentation and Swagger guide
 
-### Phase Documentation
+### Project Phases
 
 #### PHASE 1: Database Creation ✅
 - CSV data converted to SQLite (3 databases, 3,293 records)
 - `cancer.db`, `diabetes.db`, `heart_disease.db`
-- [PHASE_1_CHECKLIST.md](PHASE_1_CHECKLIST.md) - Initial setup documentation
 
 #### PHASE 2: Database Tools ✅
 - 3 database query tools with statistical analysis
 - 30 comprehensive tests (100% pass rate)
-- Documentation: [PHASE_2_COMPLETED.md](PHASE_2_COMPLETED.md), [PHASE_2_SUMMARY.txt](PHASE_2_SUMMARY.txt)
 - Files: `src/tools/base_db_tool.py`, `heart_disease_tool.py`, `cancer_tool.py`, `diabetes_tool.py`
 
 #### PHASE 3: Web Search Tool ✅
 - Medical web search with multiple API support
 - 26 comprehensive tests (100% pass rate)
-- Documentation: [PHASE_3_COMPLETED.md](PHASE_3_COMPLETED.md)
 - File: `src/tools/web_search_tool.py`
 
 #### PHASE 4: Agent Logic ✅
 - Intelligent question classification and routing
 - 46 comprehensive tests (100% pass rate)
-- Documentation: [PHASE_4_COMPLETED.md](PHASE_4_COMPLETED.md), [PHASE_4_SUMMARY.md](PHASE_4_SUMMARY.md)
 - Files: `src/agent/main_agent.py`, `agent_executor.py`
 
 #### PHASE 5: REST API ⏳
@@ -185,7 +181,7 @@ executor.print_execution_log()
 | Keywords | 110+ |
 | APIs | 3 |
 | Components | 8+ |
-| Documentation Files | 12+ |
+| Documentation Files | 2 |
 
 ---
 
@@ -336,13 +332,11 @@ python -c "from src.agent import AgentExecutor; e = AgentExecutor(); print(e.exe
 
 ---
 
-## 📞 Contact & Support
+## 📞 Support & Documentation
 
-For documentation on specific phases:
-- PHASE 1-2: See [PHASE_2_COMPLETED.md](PHASE_2_COMPLETED.md)
-- PHASE 3: See [PHASE_3_COMPLETED.md](PHASE_3_COMPLETED.md)
-- PHASE 4: See [PHASE_4_COMPLETED.md](PHASE_4_COMPLETED.md)
-- Overall: See [PROJECT_STATUS.md](PROJECT_STATUS.md)
+For more details on the API and project structure:
+- API Documentation: See [`SWAGGER_GUIDE.md`](SWAGGER_GUIDE.md)
+- Deliverables: See [`DELIVERABLES.md`](DELIVERABLES.md)
 
 ---
 
